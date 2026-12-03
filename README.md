@@ -44,4 +44,4 @@ Publicação: *Settings › Pages › Deploy from branch (main, /root)*. Para at
 HTML/CSS/JavaScript (sem frameworks) · Python (csv, json, collections) · pytest · GitHub Pages
 
 ---
-Autor: **Gabriel Antônio Ribeiro**, Analista Financeiro · [LinkedIn](https://www.linkedin.com/in/gabriel-ant%C3%B4nio-ribeiro-017808210)
+Autor: **Gabriel Antônio Ribeiro**, Analista Financeiro · [LinkedIn](https://www.linkedin.com/in/gabriel-antonio-ribeiro)
